@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.blend*
+*.mp4
+*.wav
+renders/
+review/
+PAUSE_RENDER
+.venv/
+.DS_Store
+Thumbs.db
